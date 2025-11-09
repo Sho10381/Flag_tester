@@ -1,0 +1,3 @@
+"Welcome Player 1" 
+This is the changed flag 
+{FLAG_THM_!@#$} 
